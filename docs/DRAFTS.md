@@ -49,7 +49,7 @@ What's in the box:
 • 6-command CLI: inspect / plan / verify / classify / test / scan
 • 3 example missions + 1 sample workspace
 
-Node 18.17+. MIT.
+Node 20+. MIT.
 
 **Tweet 8:**
 Sibling to free-best-router (github.com/MajidAsghariTabrizi/free-best-router):
@@ -107,7 +107,7 @@ Three things I'd want another builder to know:
 If you're building a coding agent and want an explicit, testable operating kernel — try it, break it, open an issue.
 
 github.com/MajidAsghariTabrizi/universal-engineering-agent
-MIT · 31 self-tests · zero runtime deps · Node 18.17+
+MIT · 31 self-tests · zero runtime deps · Node 20+
 
 ---
 
@@ -174,6 +174,6 @@ The key mechanisms:
 
 The kernel is a contract, not a product. It doesn't call any LLM, persist to a database, or depend on any vendor. Profile-agnostic by design — the profile supplies project-specific knowledge; the kernel owns only the generic loop.
 
-31 self-tests, zero runtime deps, MIT. Node 18.17+.
+31 self-tests, zero runtime deps, MIT. Node 20+.
 
 Built as the public reference implementation of the DeepSeek Harness dsh-universal-harness-core plugin contract. Sibling to free-best-router (a model-routing layer).

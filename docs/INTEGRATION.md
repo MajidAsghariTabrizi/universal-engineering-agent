@@ -17,7 +17,7 @@ npm install
 ```
 
 There are zero runtime dependencies. The dev-only requirement is
-Node 18.17 or later (for the built-in `node --test` runner).
+Node 20 or later (for the built-in `node --test` runner).
 
 ## Use from a script
 

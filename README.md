@@ -36,7 +36,7 @@ product**. It is the smallest possible reusable shell that an LLM-driven
 engineering agent can sit inside and still be production-safe.
 
 This repository is the **reference implementation** of that pattern. It is
-written in plain Node.js, has zero runtime dependencies, runs on Node 18.17
+written in plain Node.js, has zero runtime dependencies, runs on Node 20
 and later, and ships with a self-contained CLI plus 31 self-tests.
 
 ---

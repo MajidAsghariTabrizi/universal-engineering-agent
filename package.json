@@ -39,7 +39,7 @@
     "operating-kernel"
   ],
   "engines": {
-    "node": ">=18.17"
+    "node": ">=20"
   },
   "author": "Majid Asghari Tabrizi",
   "license": "MIT"
